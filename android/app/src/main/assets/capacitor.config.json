@@ -1,0 +1,5 @@
+{
+	"appId": "com.wifimanager.app",
+	"appName": "WiFi Manager",
+	"webDir": "dist"
+}

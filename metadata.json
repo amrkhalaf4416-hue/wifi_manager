@@ -1,0 +1,5 @@
+{
+  "name": "WiFi Manager",
+  "description": "Professional Android-style management app for Huawei HG531 V1 routers with real-time stats and device control.",
+  "requestFramePermissions": []
+}
